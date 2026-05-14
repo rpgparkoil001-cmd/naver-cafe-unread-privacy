@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Naver Cafe Unread Post Indicator</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Noto Sans', -apple-system, 'Malgun Gothic', sans-serif;
+      background: #f8f9fa;
+      color: #2d2d2d;
+      line-height: 1.75;
+      font-size: 15px;
+    }
+
+    header {
+      background: #03C75A;
+      padding: 48px 24px 44px;
+      text-align: center;
+    }
+
+    header .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 14px;
+      margin-bottom: 16px;
+    }
+
+    header .icon span {
+      color: white;
+      font-size: 26px;
+      font-weight: 900;
+    }
+
+    header h1 {
+      color: white;
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: rgba(255,255,255,0.85);
+      font-size: 14px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: -24px auto 60px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      padding: 40px 44px;
+    }
+
+    @media (max-width: 768px) {
+      .container { margin: -20px 12px 40px; padding: 28px 20px; }
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 32px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #eee;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin: 36px 0 12px;
+      padding-left: 14px;
+      border-left: 3px solid #03C75A;
+    }
+
+    h2:first-of-type { margin-top: 0; }
+
+    p { margin-bottom: 14px; }
+
+    ul {
+      margin: 8px 0 16px 20px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+      padding-left: 4px;
+    }
+
+    .highlight-box {
+      background: #f0faf4;
+      border: 1px solid #c8edd6;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+
+    .highlight-box strong {
+      color: #03C75A;
+    }
+
+    .no-collect {
+      background: #fff8f7;
+      border: 1px solid #fde0dc;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+
+    .no-collect strong {
+      color: #e53e3e;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+
+    table th {
+      background: #f5f5f5;
+      text-align: left;
+      padding: 10px 14px;
+      font-weight: 600;
+      border: 1px solid #e8e8e8;
+    }
+
+    table td {
+      padding: 10px 14px;
+      border: 1px solid #e8e8e8;
+      vertical-align: top;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: #aaa;
+    }
+
+    a { color: #03C75A; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="icon"><span>N</span></div>
+  <h1>Privacy Policy</h1>
+  <p>Naver Cafe Unread Post Indicator — Chrome Extension</p>
+</header>
+
+<div class="container">
+
+  <p class="updated">Last updated: May 14, 2026</p>
+
+  <h2>Introduction</h2>
+  <p>
+    This Privacy Policy describes how the "Naver Cafe Unread Post Indicator" Chrome extension
+    ("the Extension") handles user data. The Extension is designed to mark unread posts on
+    Naver Cafe (cafe.naver.com) with a red dot indicator. We are committed to protecting your
+    privacy and being transparent about our data practices.
+  </p>
+
+  <div class="highlight-box">
+    <strong>Summary:</strong> This Extension does not collect, transmit, or share any personal data.
+    All data is stored locally on your device and never leaves your browser.
+  </div>
+
+  <h2>Data Collection</h2>
+  <p>The Extension does <strong>not</strong> collect any personal information. Specifically, the Extension does not collect:</p>
+
+  <div class="no-collect">
+    <strong>We do NOT collect:</strong>
+    <ul style="margin-top: 8px;">
+      <li>Names, email addresses, or any personally identifiable information</li>
+      <li>Naver account credentials or login information</li>
+      <li>Browsing history outside of Naver Cafe</li>
+      <li>IP addresses or geolocation data</li>
+      <li>The content of posts you read</li>
+      <li>Your Naver Cafe membership or profile data</li>
+      <li>Cookies or tracking identifiers</li>
+    </ul>
+  </div>
+
+  <h2>Data Stored Locally</h2>
+  <p>
+    The Extension stores a minimal amount of non-personal data locally on your device using
+    Chrome's <code>chrome.storage.local</code> API. This data includes:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Data</th>
+        <th>Purpose</th>
+        <th>Storage Location</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Read post IDs</td>
+        <td>To track which posts you have already read and mark unread posts with a red dot indicator</td>
+        <td>Local browser storage only</td>
+      </tr>
+      <tr>
+        <td>Cafe filter setting</td>
+        <td>To optionally limit tracking to a specific Naver Cafe</td>
+        <td>Local browser storage only</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    This data is stored exclusively within your Chrome browser profile on your device.
+    It is never transmitted to any external server, cloud service, or third party.
+  </p>
+
+  <h2>Data Transmission</h2>
+  <p>
+    The Extension makes <strong>zero network requests</strong>. It does not communicate with any
+    external server, API, analytics service, or cloud infrastructure. The Extension operates
+    entirely within your local browser environment. The only network activity that occurs while
+    using the Extension is the normal traffic between your browser and Naver Cafe, which would
+    occur regardless of whether the Extension is installed.
+  </p>
+
+  <h2>Third-Party Data Sharing</h2>
+  <p>
+    The Extension does not share any data with third parties. There are no analytics libraries,
+    advertising SDKs, crash reporting tools, or any other third-party services embedded in the Extension.
+  </p>
+
+  <h2>Remote Code</h2>
+  <p>
+    The Extension does not use any remotely hosted code. All scripts and stylesheets are
+    bundled locally within the extension package. No external JavaScript or CSS files are
+    loaded at runtime.
+  </p>
+
+  <h2>Permissions Used</h2>
+  <p>The Extension requires the following permissions:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Permission</th>
+        <th>Reason</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>storage</code></td>
+        <td>To save the list of read post IDs locally on your device so that unread posts can be identified across browser sessions.</td>
+      </tr>
+      <tr>
+        <td><code>host_permissions: cafe.naver.com</code></td>
+        <td>To access Naver Cafe pages and detect post list elements in order to add the red dot indicator to unread posts.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>User Control and Data Deletion</h2>
+  <p>You have full control over all data stored by the Extension:</p>
+  <ul>
+    <li><strong>Clear read history:</strong> Open the Extension popup and click the "기록 초기화" (Clear History) button to delete all stored read records.</li>
+    <li><strong>Uninstall:</strong> Removing the Extension from Chrome will automatically delete all locally stored data associated with the Extension.</li>
+    <li><strong>Manual clearing:</strong> You can also clear extension data through Chrome Settings → Extensions → Naver Cafe Unread Post Indicator → Details → Clear data.</li>
+  </ul>
+
+  <h2>Children's Privacy</h2>
+  <p>
+    The Extension does not knowingly collect any data from children under the age of 13.
+    Since the Extension does not collect any personal data from any user, no special
+    provisions for children's data are necessary.
+  </p>
+
+  <h2>Security</h2>
+  <p>
+    All data is stored using Chrome's built-in <code>chrome.storage.local</code> API, which
+    is sandboxed within your browser profile and protected by Chrome's security model. Since
+    no data is transmitted over the network, there is no risk of data interception during transmission.
+  </p>
+
+  <h2>Changes to This Policy</h2>
+  <p>
+    If this Privacy Policy is updated, the changes will be posted on this page with a revised
+    "Last updated" date. Continued use of the Extension after any changes constitutes
+    acceptance of the updated policy. We encourage you to review this page periodically.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    If you have any questions or concerns about this Privacy Policy or the Extension's data
+    practices, please contact us at:
+  </p>
+  <p>
+    <strong>Email:</strong> <a href="mailto:your-email@example.com">your-email@example.com</a>
+  </p>
+
+</div>
+
+<footer>
+  &copy; 2026 Naver Cafe Unread Post Indicator. All rights reserved.
+</footer>
+
+</body>
+</html>
